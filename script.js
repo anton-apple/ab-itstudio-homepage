@@ -8,7 +8,10 @@ const fein = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (!box) return;
   const cv = document.getElementById('leinwand');
   const ctx = cv.getContext('2d');
-  const TINTE = '#121212', CREME = '#f2eee9';
+  // Farben aus dem Design: „AB" in Orange, der Punkt in Textfarbe (passt zu hell und dunkel)
+  let ORANGE = '#eb6736', TEXT = '#f2eee9';
+  const farbenLesen = () => { const c = getComputedStyle(document.documentElement); ORANGE = c.getPropertyValue('--orange').trim() || ORANGE; TEXT = c.getPropertyValue('--text').trim() || TEXT; };
+  farbenLesen();
   let W = 0, H = 0, teile = [], laeuft = false, start = 0, introBis = 0, gebaut = false, schritt = 6;
 
   function ziele() {
@@ -69,7 +72,7 @@ const fein = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     ctx.clearRect(0, 0, W, H);
     const s = schritt * 0.8;
     for (const farbe of [0, 1]) {
-      ctx.fillStyle = farbe ? CREME : TINTE;
+      ctx.fillStyle = farbe ? TEXT : ORANGE;
       for (const p of teile) {
         if (p.art !== farbe) continue;
         let k = 1;
@@ -103,6 +106,9 @@ const fein = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     zuletztW = w; clearTimeout(timer);
     timer = setTimeout(() => aufbauen(false), 180);
   }).observe(box);
+
+  const schema = window.matchMedia('(prefers-color-scheme: light)');
+  if (schema.addEventListener) schema.addEventListener('change', () => { farbenLesen(); zeichnen(performance.now() / 1000); });
 
   const los = () => { zuletztW = Math.round(box.getBoundingClientRect().width); aufbauen(true); };
   const fertig = document.fonts && document.fonts.load ? Promise.race([document.fonts.load('700 100px "IBM Plex Mono"'), new Promise(r => setTimeout(r, 2500))]) : Promise.resolve();
