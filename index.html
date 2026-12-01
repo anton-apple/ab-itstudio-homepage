@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AB IT.Studios</title>
-<meta name="description" content="AB IT.Studios aus Hemmingen baut Websites, Web-Apps und Games für Betriebe aus der Region.">
+<meta name="description" content="AB IT.Studios aus Hannover: Websites, Web-Apps, Games und Betreuung.">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,34 +16,23 @@
   <div class="seite">
     <header class="kopfzeile" id="kopf">
       <nav class="nav" aria-label="Hauptnavigation">
-        <a class="nav__marke" href="#start"><img src="assets/logo.png" alt="" width="40" height="40">AB IT.Studios</a>
+        <a class="nav__marke" href="index.html" aria-current="page"><img src="assets/logo.png" alt="" width="40" height="40"><span>AB IT.Studios</span></a>
         <div class="nav__links">
-          <a class="nav__link" href="#projekte">Projekte</a>
-          <a class="nav__link" href="#leistungen">Leistungen</a>
-          <a class="nav__link" href="#ablauf">Ablauf</a>
-          <a class="nav__link" href="#wir">Wir</a>
+          <a class="nav__link" href="projekte.html">Projekte</a>
+          <a class="nav__link" href="kontakt.html">Kontakt</a>
         </div>
-        <a class="knopf knopf--primaer knopf--klein nav__cta" href="#formular">Projekt anfragen</a>
-        <button class="knopf knopf--glas knopf--klein nav__menueknopf" id="menueknopf" type="button" aria-expanded="false" aria-controls="menue">Menü</button>
       </nav>
-      <div class="menue" id="menue" hidden>
-        <a href="#projekte">Projekte</a>
-        <a href="#leistungen">Leistungen</a>
-        <a href="#ablauf">Ablauf</a>
-        <a href="#wir">Wir</a>
-        <a class="knopf knopf--primaer" href="#formular">Projekt anfragen</a>
-      </div>
     </header>
 
     <main>
-      <section class="buehne" id="start" aria-labelledby="hero-titel">
+      <section class="buehne buehne--start" aria-labelledby="hero-titel">
         <div class="buehne__text">
-          <div class="plaketten"><span class="plakette plakette--auf-orange">IT.Studios</span><span class="plakette plakette--auf-orange">Hemmingen · Region Hannover</span></div>
-          <h1 class="t-hero" id="hero-titel">Wir bauen Websites, Apps und Games<span class="punkt"></span></h1>
-          <p class="t-lead">Für Betriebe aus der Region und alle, die online zeigen wollen, was sie können. Persönlich, zum festen Preis, und die Domain gehört am Ende dir.</p>
+          <div class="plaketten"><span class="plakette plakette--auf-orange">Hannover</span></div>
+          <h1 class="t-hero" id="hero-titel">Anton &amp; Ben<span class="punkt"></span></h1>
+          <p class="t-lead">Websites, Web-Apps, Games und Betreuung.</p>
           <div class="buehne__aktionen">
-            <a class="knopf knopf--tinte" href="#formular">Projekt anfragen</a>
-            <a class="buehne__link" href="#projekte">Projekte ansehen</a>
+            <a class="knopf knopf--tinte" href="projekte.html">Projekte ansehen</a>
+            <a class="knopf knopf--rand" href="kontakt.html">Kontakt</a>
           </div>
         </div>
         <div class="partikel" id="partikel">
@@ -51,208 +40,10 @@
           <span class="nur-lesbar">Das Kürzel AB. setzt sich aus kleinen Quadraten zusammen.</span>
         </div>
       </section>
-
-      <section class="abschnitt" id="projekte" aria-labelledby="projekte-titel">
-        <div class="projekte__kopf">
-          <div class="abschnitt__kopf zeige">
-            <span class="marker">01 — Projekte</span>
-            <h2 class="t-titel" id="projekte-titel">Was wir gebaut haben<span class="punkt punkt--orange titel-punkt"></span></h2>
-            <p class="t-lead">Echte Seiten, live im Netz. Scroll im Bildschirm durch die Seite oder wechsel zum nächsten Projekt.</p>
-          </div>
-          <div class="segment zeige" id="segment" role="group" aria-label="Projekt wählen" style="--i: 1">
-            <span class="segment__marke" aria-hidden="true"></span>
-            <button class="segment__knopf" type="button" data-ziel="0" aria-controls="folie-spt" aria-current="true">SPT Trading</button>
-            <button class="segment__knopf" type="button" data-ziel="1" aria-controls="folie-coralina">Coralina</button>
-            <button class="segment__knopf" type="button" data-ziel="2" aria-controls="folie-bestatter">Bestatter</button>
-          </div>
-        </div>
-
-        <div class="galerie-rahmen">
-        <div class="kreis kreis--1" aria-hidden="true"></div>
-        <div class="galerie zeige" id="galerie" aria-roledescription="Galerie" aria-label="Projekte" style="--i: 2">
-          <article class="folie glas" id="folie-spt" role="group" aria-roledescription="Projekt" aria-label="1 von 3: SPT Trading">
-            <div class="folie__text">
-              <div class="plaketten"><span class="plakette plakette--orange"><span class="punkt"></span>Live</span><span class="plakette">Website</span><span class="plakette">Bezahlung</span></div>
-              <h3 class="t-h2">SPT Trading</h3>
-              <p class="t-text">Verkaufsseite für einen Trading-Kurs, mit Online-Bezahlung und automatischem Zugang zum Kurs. Gebaut für Handy und Desktop.</p>
-              <div class="folie__aktionen">
-                <a class="knopf knopf--glas knopf--klein" href="https://spt-trading.de" target="_blank" rel="noopener">spt-trading.de öffnen<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-                <button class="knopf knopf--glas knopf--klein" type="button" data-abspielen aria-pressed="false"><svg class="ic-spielen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg><svg class="ic-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5.5v13M15 5.5v13"/></svg><span>Durchscrollen</span></button>
-              </div>
-            </div>
-            <div class="geraete">
-              <div class="geraete__buehne">
-                <div class="laptop">
-                  <div class="laptop__deckel">
-                    <div class="schirm">
-                      <div class="schirm__scroller" tabindex="0" aria-label="spt-trading.de am Desktop, zum Scrollen">
-                        <img src="shots/spt-desktop.jpg" width="1200" height="9462" alt="Die komplette Startseite von spt-trading.de am Desktop" loading="lazy" decoding="async">
-                      </div>
-                      <div class="schirm__balken" aria-hidden="true"><span class="schirm__daumen"></span></div>
-                    </div>
-                  </div>
-                  <div class="laptop__basis" aria-hidden="true"></div>
-                </div>
-                <div class="handy"><div class="handy__schirm"><img src="shots/spt-mobil.jpg" width="540" height="1169" alt="spt-trading.de auf dem Handy" loading="lazy" decoding="async"></div></div>
-              </div>
-            </div>
-          </article>
-
-          <article class="folie glas" id="folie-coralina" role="group" aria-roledescription="Projekt" aria-label="2 von 3: Coralina">
-            <div class="folie__text">
-              <div class="plaketten"><span class="plakette plakette--orange"><span class="punkt"></span>Live</span><span class="plakette">Game</span><span class="plakette">3D</span></div>
-              <h3 class="t-h2">Coralina</h3>
-              <p class="t-text">Ein Open-World-Spiel, das direkt im Browser läuft: eine Stadt am Meer mit Autos, Helikoptern, Missionen, Rennen und Online-Modus.</p>
-              <p class="t-klein folie__notiz">Läuft am Mac und auf dem iPad.</p>
-              <div class="folie__aktionen">
-                <a class="knopf knopf--glas knopf--klein" href="https://coralina.antonschachschal.de/" target="_blank" rel="noopener">Im Browser spielen<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-              </div>
-            </div>
-            <div class="geraete geraete--ohne-handy">
-              <div class="geraete__buehne">
-                <div class="laptop">
-                  <div class="laptop__deckel">
-                    <div class="schirm">
-                      <div class="schirm__titel">
-                        <span class="t-label">Open World · Browser</span>
-                        <strong>Coralina<span class="punkt"></span></strong>
-                        <span class="t-label">Autos · Missionen · Online</span>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="laptop__basis" aria-hidden="true"></div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article class="folie glas" id="folie-bestatter" role="group" aria-roledescription="Projekt" aria-label="3 von 3: Bestatter mit Tischlerei">
-            <div class="folie__text">
-              <div class="plaketten"><span class="plakette plakette--orange">Konzeptstudie</span><span class="plakette">Website</span></div>
-              <h3 class="t-h2">Bestatter mit Tischlerei</h3>
-              <p class="t-text">Ruhige, würdevolle Seite für ein Bestattungshaus mit eigener Tischlerei. Mit erfundenem Namen entworfen, bereit für einen echten Betrieb.</p>
-              <div class="folie__aktionen">
-                <button class="knopf knopf--glas knopf--klein" type="button" data-abspielen aria-pressed="false"><svg class="ic-spielen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg><svg class="ic-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5.5v13M15 5.5v13"/></svg><span>Durchscrollen</span></button>
-                <a class="knopf knopf--glas knopf--klein" href="#formular">So eine Seite anfragen</a>
-              </div>
-            </div>
-            <div class="geraete">
-              <div class="geraete__buehne">
-                <div class="laptop">
-                  <div class="laptop__deckel">
-                    <div class="schirm">
-                      <div class="schirm__scroller" tabindex="0" aria-label="Bestatter-Konzept am Desktop, zum Scrollen">
-                        <img src="shots/bestatter-desktop.jpg" width="1200" height="2440" alt="Startseite des Bestatter-Konzepts am Desktop" loading="lazy" decoding="async">
-                      </div>
-                      <div class="schirm__balken" aria-hidden="true"><span class="schirm__daumen"></span></div>
-                    </div>
-                  </div>
-                  <div class="laptop__basis" aria-hidden="true"></div>
-                </div>
-                <div class="handy"><div class="handy__schirm"><img src="shots/bestatter-mobil.jpg" width="540" height="1169" alt="Das Bestatter-Konzept auf dem Handy" loading="lazy" decoding="async"></div></div>
-              </div>
-            </div>
-          </article>
-        </div>
-        </div>
-
-        <div class="galerie__fuss">
-          <span class="t-label galerie__zaehler" id="zaehler" aria-live="polite">01 / 03</span>
-          <div class="galerie__pfeile">
-            <button class="knopf knopf--glas knopf--rund" id="zurueck" type="button" aria-label="Vorheriges Projekt" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-            <button class="knopf knopf--glas knopf--rund" id="weiter" type="button" aria-label="Nächstes Projekt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
-          </div>
-        </div>
-      </section>
-
-      <section class="abschnitt" id="leistungen" aria-labelledby="leistungen-titel">
-        <div class="abschnitt__kopf zeige">
-          <span class="marker">02 — Leistungen</span>
-          <h2 class="t-titel" id="leistungen-titel">Was wir bauen<span class="punkt punkt--orange titel-punkt"></span></h2>
-          <p class="t-lead">Du sagst, was du brauchst. Wir sagen ehrlich, was sinnvoll ist.</p>
-        </div>
-        <div class="raster raster--4">
-          <article class="karte glas zeige" style="--i: 0">
-            <h3 class="t-h3 karte__titel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>Websites</h3>
-            <p class="t-text">Seiten, die auf dem Handy sofort zeigen, was du machst und wie man dich erreicht.</p>
-          </article>
-          <article class="karte glas zeige" style="--i: 1">
-            <h3 class="t-h3 karte__titel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-4 3 4 3"/><path d="m16 9 4 3-4 3"/><path d="m13.5 6-3 12"/></svg>Web-Apps</h3>
-            <p class="t-text">Kleine Werkzeuge für Abläufe, die heute noch auf Zetteln, in Tabellen oder in Mails stecken.</p>
-          </article>
-          <article class="karte glas zeige" style="--i: 2">
-            <h3 class="t-h3 karte__titel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 11h4M8 9v4"/><path d="M15 12h.01M18 10h.01"/><path d="M17.3 5H6.7a4 4 0 0 0-3.96 3.43l-.85 6A3 3 0 0 0 4.86 18c.9 0 1.73-.4 2.3-1.1L8.5 15h7l1.34 1.9A2.9 2.9 0 0 0 19.14 18a3 3 0 0 0 2.97-3.57l-.85-6A4 4 0 0 0 17.3 5Z"/></svg>Games</h3>
-            <p class="t-text">Browser-Spiele und interaktive Erlebnisse, zum Lernen, für eine Aktion oder einfach zum Spielen.</p>
-          </article>
-          <article class="karte glas zeige" style="--i: 3">
-            <h3 class="t-h3 karte__titel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>Betreuung</h3>
-            <p class="t-text">Auf Wunsch kümmern wir uns nach dem Start um Änderungen und Updates.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="abschnitt" id="ablauf" aria-labelledby="ablauf-titel">
-        <div class="abschnitt__kopf zeige">
-          <span class="marker">03 — Ablauf</span>
-          <h2 class="t-titel" id="ablauf-titel">So arbeiten wir<span class="punkt punkt--orange titel-punkt"></span></h2>
-        </div>
-        <div class="glas ablauf zeige" id="ablaufbox">
-          <div class="ablauf__schiene" aria-hidden="true"><div class="ablauf__fuellung"></div></div>
-          <ol class="ablauf__liste">
-            <li class="schritt"><span class="schritt__nr">01</span><div><h3 class="t-h3">Gespräch</h3><p>Wir kommen vorbei oder rufen an und klären, was du brauchst.</p></div></li>
-            <li class="schritt"><span class="schritt__nr">02</span><div><h3 class="t-h3">Angebot</h3><p>Fester Preis, klarer Umfang. Was nicht enthalten ist, steht auch drin.</p></div></li>
-            <li class="schritt"><span class="schritt__nr">03</span><div><h3 class="t-h3">Umsetzung</h3><p>Zwei bis drei Wochen, sobald Texte und Fotos da sind. Du siehst Zwischenstände.</p></div></li>
-            <li class="schritt"><span class="schritt__nr">04</span><div><h3 class="t-h3">Livegang</h3><p>Die Seite geht auf deiner Domain online. Die Domain läuft auf deinen Namen.</p></div></li>
-          </ol>
-        </div>
-      </section>
-
-      <section class="abschnitt" id="wir" aria-labelledby="wir-titel">
-        <div class="kreis kreis--2" aria-hidden="true"></div>
-        <div class="wir">
-          <div class="wir__text zeige">
-            <span class="marker">04 — Wir</span>
-            <h2 class="t-titel" id="wir-titel">Zwei aus Hemmingen<span class="punkt punkt--orange titel-punkt"></span></h2>
-            <p class="t-text">Wir sind Anton und Bennet. Wir bauen mit modernen Werkzeugen und mit KI, aber jede Seite wird von uns gestaltet, geprüft und übergeben.</p>
-            <ul class="haken">
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Fester Preis, bevor wir anfangen.</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Die Domain läuft auf deinen Namen.</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Wir sitzen in der Region und kommen vorbei.</span></li>
-            </ul>
-          </div>
-          <div class="wir__personen">
-            <article class="karte person glas zeige" style="--i: 0"><span class="person__buchstabe" aria-hidden="true">A<span class="punkt"></span></span><div><h3 class="t-h3">Anton Schachschal</h3><p class="t-klein">Mitgründer</p></div></article>
-            <article class="karte person glas zeige" style="--i: 1"><span class="person__buchstabe" aria-hidden="true">B<span class="punkt"></span></span><div><h3 class="t-h3">Bennet Schmidt</h3><p class="t-klein">Mitgründer</p></div></article>
-          </div>
-        </div>
-      </section>
-
-      <section class="abschnitt" id="kontakt" aria-labelledby="kontakt-titel">
-        <div class="kontakt">
-          <div class="kontakt__text zeige">
-            <span class="marker">05 — Kontakt</span>
-            <h2 class="t-titel" id="kontakt-titel">Erzähl uns von deinem Projekt<span class="punkt punkt--orange titel-punkt"></span></h2>
-            <p class="t-lead">Ein paar Sätze reichen. Wir melden uns persönlich bei dir.</p>
-            <div class="adresse"><code id="mail">[E-MAIL]</code><button class="knopf knopf--glas knopf--klein" id="kopieren" type="button">Kopieren</button></div>
-          </div>
-          <form class="glas formular zeige" id="formular" novalidate aria-labelledby="kontakt-titel" style="--i: 1">
-            <div class="formular__zeile">
-              <label class="feld" for="f-name"><span class="feld__label">Name</span><input class="feld__eingabe" id="f-name" name="name" autocomplete="name" placeholder="Jana Beispiel"></label>
-              <label class="feld" for="f-mail"><span class="feld__label">E-Mail</span><input class="feld__eingabe" id="f-mail" name="email" type="email" autocomplete="email" placeholder="jana@firma.de"></label>
-            </div>
-            <label class="feld" for="f-text"><span class="feld__label">Worum geht es?</span><textarea class="feld__eingabe" id="f-text" name="nachricht" placeholder="Website, App, Game …"></textarea></label>
-            <div class="formular__fuss">
-              <span class="t-klein">Deine Angaben nutzen wir nur, um dir zu antworten.</span>
-              <button class="knopf knopf--primaer" type="submit">Anfrage senden</button>
-            </div>
-            <p class="meldung" id="meldung" role="status" hidden></p>
-          </form>
-        </div>
-      </section>
     </main>
 
     <footer class="fuss">
-      <div class="fuss__marke"><img src="assets/logo.png" alt="AB IT.Studios" width="48" height="48"><span>© 2026 AB IT.Studios · Hemmingen</span></div>
+      <div class="fuss__marke"><img src="assets/logo.png" alt="AB IT.Studios" width="48" height="48"><span>© 2026 AB IT.Studios · Hannover</span></div>
       <nav aria-label="Rechtliches"><a href="#">Impressum</a><a href="#">Datenschutz</a></nav>
     </footer>
   </div>

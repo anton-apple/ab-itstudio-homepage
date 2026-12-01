@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kontakt · AB IT.Studios</title>
+<meta name="description" content="Kontakt zu AB IT.Studios in Hannover.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wand">
+  <div class="seite">
+    <header class="kopfzeile" id="kopf">
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a class="nav__marke" href="index.html"><img src="assets/logo.png" alt="" width="40" height="40"><span>AB IT.Studios</span></a>
+        <div class="nav__links">
+          <a class="nav__link" href="projekte.html">Projekte</a>
+          <a class="nav__link" href="kontakt.html" aria-current="page">Kontakt</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="abschnitt" id="kontakt" aria-labelledby="kontakt-titel">
+        <div class="kreis kreis--2" aria-hidden="true"></div>
+        <div class="kontakt">
+          <div class="kontakt__text zeige">
+            <h1 class="t-titel" id="kontakt-titel">Kontakt<span class="punkt punkt--orange titel-punkt"></span></h1>
+            <div class="adresse"><code id="mail">[E-MAIL]</code><button class="knopf knopf--glas knopf--klein" id="kopieren" type="button">Kopieren</button></div>
+          </div>
+          <form class="glas formular zeige" id="formular" novalidate aria-labelledby="kontakt-titel" style="--i: 1">
+            <div class="formular__zeile">
+              <label class="feld" for="f-name"><span class="feld__label">Name</span><input class="feld__eingabe" id="f-name" name="name" autocomplete="name" placeholder="Jana Beispiel"></label>
+              <label class="feld" for="f-mail"><span class="feld__label">E-Mail</span><input class="feld__eingabe" id="f-mail" name="email" type="email" autocomplete="email" placeholder="jana@firma.de"></label>
+            </div>
+            <label class="feld" for="f-text"><span class="feld__label">Nachricht</span><textarea class="feld__eingabe" id="f-text" name="nachricht" placeholder="Website, App, Game …"></textarea></label>
+            <div class="formular__fuss">
+              <button class="knopf knopf--primaer" type="submit">Senden</button>
+            </div>
+            <p class="meldung" id="meldung" role="status" hidden></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="fuss">
+      <div class="fuss__marke"><img src="assets/logo.png" alt="AB IT.Studios" width="48" height="48"><span>© 2026 AB IT.Studios · Hannover</span></div>
+      <nav aria-label="Rechtliches"><a href="#">Impressum</a><a href="#">Datenschutz</a></nav>
+    </footer>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

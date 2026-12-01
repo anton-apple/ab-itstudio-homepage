@@ -5,6 +5,7 @@ const fein = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 /* ---------- Intro: Quadrate fliegen vom Ring ins „AB." ---------- */
 (function () {
   const box = document.getElementById('partikel');
+  if (!box) return;
   const cv = document.getElementById('leinwand');
   const ctx = cv.getContext('2d');
   const TINTE = '#121212', CREME = '#f2eee9';
@@ -108,19 +109,10 @@ const fein = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   fertig.then(los, los);
 })();
 
-/* ---------- Menü ---------- */
-const menue = (function () {
-  const k = document.getElementById('menueknopf'), m = document.getElementById('menue');
-  const zu = () => { m.hidden = true; k.setAttribute('aria-expanded', 'false'); };
-  k.addEventListener('click', () => { const auf = m.hidden; m.hidden = !auf; k.setAttribute('aria-expanded', String(auf)); });
-  m.addEventListener('click', e => { if (e.target.closest('a')) zu(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !m.hidden) { zu(); k.focus(); } });
-  return { zu };
-})();
-
 /* ---------- Projekt-Galerie ---------- */
 (function () {
   const bahn = document.getElementById('galerie');
+  if (!bahn) return;
   const folien = [...bahn.querySelectorAll('.folie')];
   const segment = document.getElementById('segment');
   const marke = segment.querySelector('.segment__marke');
@@ -261,7 +253,7 @@ const menue = (function () {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(marker);
 })();
 
-/* ---------- Einblenden, Kopf, Kreise, Ablauf ---------- */
+/* ---------- Einblenden, Kopf, Kreise ---------- */
 (function () {
   const els = document.querySelectorAll('.zeige, .titel-punkt');
   if ('IntersectionObserver' in window && !ruhig) {
@@ -273,65 +265,44 @@ const menue = (function () {
 
   const kopf = document.getElementById('kopf');
   const kreise = [...document.querySelectorAll('.kreis')];
-  const box = document.getElementById('ablaufbox');
-  const schritte = box.querySelectorAll('.schritt');
-  const formular = document.getElementById('formular');
-  const links = [...document.querySelectorAll('.nav__link')];
-  const ziele = links.map(a => document.querySelector(a.getAttribute('href')));
   let geplant = false;
   function aktualisieren() {
     geplant = false;
-    const y = window.scrollY, vh = window.innerHeight;
-    kopf.classList.toggle('gescrollt', y > 40);
+    const vh = window.innerHeight;
+    kopf.classList.toggle('gescrollt', window.scrollY > 40);
     if (!ruhig) kreise.forEach(k => {
       const r = k.parentElement.getBoundingClientRect();
       k.style.transform = `translate3d(0, ${((r.top + r.height / 2 - vh / 2) * -0.12).toFixed(1)}px, 0)`;
     });
-    const r = box.getBoundingClientRect();
-    const f = Math.min(1, Math.max(0, (vh * 0.78 - r.top) / (r.height + vh * 0.25)));
-    box.style.setProperty('--fortschritt', ruhig ? 1 : f.toFixed(3));
-    schritte.forEach((s, i) => s.classList.toggle('aktiv', ruhig || f >= i / (schritte.length - 1) - 0.02));
-    const fr = formular.getBoundingClientRect();
-    kopf.classList.toggle('am-formular', fr.top < vh * 0.75 && fr.bottom > 0);
-    let aktiv = -1;
-    ziele.forEach((z, i) => { if (z && z.getBoundingClientRect().top < vh * 0.4) aktiv = i; });
-    if (document.getElementById('kontakt').getBoundingClientRect().top < vh * 0.4) aktiv = -1;
-    links.forEach((a, i) => i === aktiv ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
   }
   window.addEventListener('scroll', () => { if (!geplant) { geplant = true; requestAnimationFrame(aktualisieren); } }, { passive: true });
   window.addEventListener('resize', aktualisieren);
   aktualisieren();
-
-  if (fein && !ruhig) {
-    document.querySelectorAll('.karte').forEach(k => k.addEventListener('pointermove', e => {
-      const r = k.getBoundingClientRect();
-      k.style.setProperty('--mx', (e.clientX - r.left) + 'px'); k.style.setProperty('--my', (e.clientY - r.top) + 'px');
-    }));
-  }
 })();
 
-/* ---------- Kontakt: jeder „Projekt anfragen"-Link führt direkt ins Formular ---------- */
+/* ---------- Kontakt: Adresse kopieren, Formular öffnet das Mailprogramm ---------- */
 (function () {
-  const form = document.getElementById('formular'), name = document.getElementById('f-name');
-  document.querySelectorAll('a[href="#formular"]').forEach(a => a.addEventListener('click', e => {
-    e.preventDefault();
-    menue.zu();
-    form.scrollIntoView({ behavior: ruhig ? 'auto' : 'smooth', block: 'start' });
-    if (fein) name.focus({ preventScroll: true });
-  }));
-
+  const form = document.getElementById('formular');
+  if (!form) return;
   const btn = document.getElementById('kopieren'), mail = document.getElementById('mail');
   btn.addEventListener('click', () => {
     const markieren = () => { const s = window.getSelection(), r = document.createRange(); r.selectNodeContents(mail); s.removeAllRanges(); s.addRange(r); btn.textContent = 'Markiert'; };
-    try { navigator.clipboard.writeText(mail.textContent).then(() => { btn.textContent = 'Kopiert'; }, markieren); } catch (err) { markieren(); }
+    try { navigator.clipboard.writeText(mail.textContent.trim()).then(() => { btn.textContent = 'Kopiert'; }, markieren); } catch (err) { markieren(); }
     setTimeout(() => { btn.textContent = 'Kopieren'; }, 2200);
   });
   const meldung = document.getElementById('meldung');
+  const zeigen = text => { meldung.textContent = text; meldung.hidden = false; };
   form.addEventListener('submit', e => {
     e.preventDefault();
+    const name = document.getElementById('f-name').value.trim();
     const mailFeld = document.getElementById('f-mail');
-    if (!mailFeld.value.includes('@')) { meldung.textContent = 'Gib eine E-Mail-Adresse ein, damit wir dir antworten können.'; meldung.hidden = false; mailFeld.focus(); return; }
-    meldung.textContent = 'Das Formular wird beim Livegang angeschlossen. Bis dahin schreib uns bitte direkt per Mail.';
-    meldung.hidden = false;
+    const text = document.getElementById('f-text').value.trim();
+    if (!mailFeld.value.includes('@')) { zeigen('Bitte E-Mail-Adresse eingeben.'); mailFeld.focus(); return; }
+    const ziel = mail.textContent.trim();
+    if (!ziel.includes('@')) { zeigen('Das Formular ist noch nicht angeschlossen.'); return; }
+    const betreff = 'Anfrage' + (name ? ' von ' + name : '');
+    const inhalt = text + '\n\n' + (name ? name + '\n' : '') + mailFeld.value.trim();
+    window.location.href = 'mailto:' + ziel + '?subject=' + encodeURIComponent(betreff) + '&body=' + encodeURIComponent(inhalt);
+    zeigen('Dein Mailprogramm öffnet sich mit der Nachricht.');
   });
 })();
