@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projekte · AB IT.Studios</title>
+<meta name="description" content="Projekte von AB IT.Studios: SPT Trading, Coralina und ein Bestatter-Konzept.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wand">
+  <div class="seite">
+    <header class="kopfzeile" id="kopf">
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a class="nav__marke" href="index.html"><img src="assets/logo.png" alt="" width="40" height="40"><span>AB IT.Studios</span></a>
+        <div class="nav__links">
+          <a class="nav__link" href="projekte.html" aria-current="page">Projekte</a>
+          <a class="nav__link" href="kontakt.html">Kontakt</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="abschnitt" id="projekte" aria-labelledby="projekte-titel">
+        <div class="projekte__kopf">
+          <h1 class="t-titel zeige" id="projekte-titel">Projekte<span class="punkt punkt--orange titel-punkt"></span></h1>
+          <div class="segment zeige" id="segment" role="group" aria-label="Projekt wählen" style="--i: 1">
+            <span class="segment__marke" aria-hidden="true"></span>
+            <button class="segment__knopf" type="button" data-ziel="0" aria-controls="folie-spt" aria-current="true">SPT Trading</button>
+            <button class="segment__knopf" type="button" data-ziel="1" aria-controls="folie-coralina">Coralina</button>
+            <button class="segment__knopf" type="button" data-ziel="2" aria-controls="folie-bestatter">Bestatter</button>
+          </div>
+        </div>
+
+        <div class="galerie-rahmen">
+        <div class="kreis kreis--1" aria-hidden="true"></div>
+        <div class="galerie zeige" id="galerie" aria-roledescription="Galerie" aria-label="Projekte" style="--i: 2">
+          <article class="folie glas" id="folie-spt" role="group" aria-roledescription="Projekt" aria-label="1 von 3: SPT Trading">
+            <div class="folie__text">
+              <div class="plaketten"><span class="plakette plakette--orange"><span class="punkt"></span>Live</span><span class="plakette">Website</span><span class="plakette">Bezahlung</span></div>
+              <h2 class="t-h2">SPT Trading</h2>
+              <p class="t-text">Verkaufsseite für einen Trading-Kurs mit Online-Bezahlung und automatischem Kurszugang.</p>
+              <div class="folie__aktionen">
+                <a class="knopf knopf--glas knopf--klein" href="https://spt-trading.de" target="_blank" rel="noopener">spt-trading.de<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                <button class="knopf knopf--glas knopf--klein" type="button" data-abspielen aria-pressed="false"><svg class="ic-spielen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg><svg class="ic-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5.5v13M15 5.5v13"/></svg><span>Durchscrollen</span></button>
+              </div>
+            </div>
+            <div class="geraete">
+              <div class="geraete__buehne">
+                <div class="laptop">
+                  <div class="laptop__deckel">
+                    <div class="schirm">
+                      <div class="schirm__scroller" tabindex="0" aria-label="spt-trading.de am Desktop, zum Scrollen">
+                        <img src="shots/spt-desktop.jpg" width="1200" height="9462" alt="Die komplette Startseite von spt-trading.de am Desktop" loading="lazy" decoding="async">
+                      </div>
+                      <div class="schirm__balken" aria-hidden="true"><span class="schirm__daumen"></span></div>
+                    </div>
+                  </div>
+                  <div class="laptop__basis" aria-hidden="true"></div>
+                </div>
+                <div class="handy"><div class="handy__schirm"><img src="shots/spt-mobil.jpg" width="540" height="1169" alt="spt-trading.de auf dem Handy" loading="lazy" decoding="async"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="folie glas" id="folie-coralina" role="group" aria-roledescription="Projekt" aria-label="2 von 3: Coralina">
+            <div class="folie__text">
+              <div class="plaketten"><span class="plakette plakette--orange"><span class="punkt"></span>Live</span><span class="plakette">Game</span><span class="plakette">3D</span></div>
+              <h2 class="t-h2">Coralina</h2>
+              <p class="t-text">Open-World-Spiel im Browser: Stadt am Meer, Autos, Helikopter, Missionen, Rennen, Online-Modus.</p>
+              <p class="t-klein folie__notiz">Läuft am Mac und auf dem iPad.</p>
+              <div class="folie__aktionen">
+                <a class="knopf knopf--glas knopf--klein" href="https://coralina.antonschachschal.de/" target="_blank" rel="noopener">Spielen<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              </div>
+            </div>
+            <div class="geraete geraete--ohne-handy">
+              <div class="geraete__buehne">
+                <div class="laptop">
+                  <div class="laptop__deckel">
+                    <div class="schirm">
+                      <div class="schirm__titel">
+                        <span class="t-label">Open World · Browser</span>
+                        <strong>Coralina<span class="punkt"></span></strong>
+                        <span class="t-label">Autos · Missionen · Online</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="laptop__basis" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="folie glas" id="folie-bestatter" role="group" aria-roledescription="Projekt" aria-label="3 von 3: Bestatter mit Tischlerei">
+            <div class="folie__text">
+              <div class="plaketten"><span class="plakette plakette--orange">Konzept</span><span class="plakette">Website</span></div>
+              <h2 class="t-h2">Bestatter mit Tischlerei</h2>
+              <p class="t-text">Website-Konzept für ein Bestattungshaus mit eigener Tischlerei.</p>
+              <div class="folie__aktionen">
+                <button class="knopf knopf--glas knopf--klein" type="button" data-abspielen aria-pressed="false"><svg class="ic-spielen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg><svg class="ic-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5.5v13M15 5.5v13"/></svg><span>Durchscrollen</span></button>
+              </div>
+            </div>
+            <div class="geraete">
+              <div class="geraete__buehne">
+                <div class="laptop">
+                  <div class="laptop__deckel">
+                    <div class="schirm">
+                      <div class="schirm__scroller" tabindex="0" aria-label="Bestatter-Konzept am Desktop, zum Scrollen">
+                        <img src="shots/bestatter-desktop.jpg" width="1200" height="2440" alt="Startseite des Bestatter-Konzepts am Desktop" loading="lazy" decoding="async">
+                      </div>
+                      <div class="schirm__balken" aria-hidden="true"><span class="schirm__daumen"></span></div>
+                    </div>
+                  </div>
+                  <div class="laptop__basis" aria-hidden="true"></div>
+                </div>
+                <div class="handy"><div class="handy__schirm"><img src="shots/bestatter-mobil.jpg" width="540" height="1169" alt="Das Bestatter-Konzept auf dem Handy" loading="lazy" decoding="async"></div></div>
+              </div>
+            </div>
+          </article>
+        </div>
+        </div>
+
+        <div class="galerie__fuss">
+          <span class="t-label galerie__zaehler" id="zaehler" aria-live="polite">01 / 03</span>
+          <div class="galerie__pfeile">
+            <button class="knopf knopf--glas knopf--rund" id="zurueck" type="button" aria-label="Vorheriges Projekt" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+            <button class="knopf knopf--glas knopf--rund" id="weiter" type="button" aria-label="Nächstes Projekt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="fuss">
+      <div class="fuss__marke"><img src="assets/logo.png" alt="AB IT.Studios" width="48" height="48"><span>© 2026 AB IT.Studios · Hannover</span></div>
+      <nav aria-label="Rechtliches"><a href="#">Impressum</a><a href="#">Datenschutz</a></nav>
+    </footer>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
